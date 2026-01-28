@@ -1,0 +1,17 @@
+print("Welcome to Treasure Island.")
+print("Your mission is to find the treasure.")
+a= input("Do you wanna go left or right?")
+if a == "right":
+    print("You were engulfed by a funny looking cat!!")
+else:
+    b=input("You see an ocean. Do you wanna swim or wait?")
+    if b=="wait":
+        print("You were killed by piranhas")
+    else:
+        c= input("You see a door. Which dor you wanna select? Red, Blue or Yellow?")
+        if c=="yellow":
+            print("OH NO!YOU DIE")
+        elif c=="red":
+            print("OH NO!! YOU DIE")
+        else:
+            print("YOU WIN YAYYY")
